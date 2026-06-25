@@ -1,0 +1,7 @@
+C:\Users\prabhas.gundavolu\OneDrive - Acuvate Software Private Limited\Desktop\ADO.NET Web API CSharp\05-05-2026\ADO.NETEmployees\ADO.NETEmployees\obj\Debug\ADO.NETEmployees.csproj.AssemblyReference.cache
+C:\Users\prabhas.gundavolu\OneDrive - Acuvate Software Private Limited\Desktop\ADO.NET Web API CSharp\05-05-2026\ADO.NETEmployees\ADO.NETEmployees\obj\Debug\ADO.NETEmployees.csproj.CoreCompileInputs.cache
+C:\Users\prabhas.gundavolu\OneDrive - Acuvate Software Private Limited\Desktop\ADO.NET Web API CSharp\05-05-2026\ADO.NETEmployees\ADO.NETEmployees\bin\Debug\ADO.NETEmployees.exe.config
+C:\Users\prabhas.gundavolu\OneDrive - Acuvate Software Private Limited\Desktop\ADO.NET Web API CSharp\05-05-2026\ADO.NETEmployees\ADO.NETEmployees\bin\Debug\ADO.NETEmployees.exe
+C:\Users\prabhas.gundavolu\OneDrive - Acuvate Software Private Limited\Desktop\ADO.NET Web API CSharp\05-05-2026\ADO.NETEmployees\ADO.NETEmployees\bin\Debug\ADO.NETEmployees.pdb
+C:\Users\prabhas.gundavolu\OneDrive - Acuvate Software Private Limited\Desktop\ADO.NET Web API CSharp\05-05-2026\ADO.NETEmployees\ADO.NETEmployees\obj\Debug\ADO.NETEmployees.exe
+C:\Users\prabhas.gundavolu\OneDrive - Acuvate Software Private Limited\Desktop\ADO.NET Web API CSharp\05-05-2026\ADO.NETEmployees\ADO.NETEmployees\obj\Debug\ADO.NETEmployees.pdb
